@@ -16,3 +16,8 @@
 
 
 ## aditional ones
+
+- http://wikistat.fr/  des tutos ,  des travaux , des Burrows
+
+> awesome awesome awesome   
+des tutos et des exos
