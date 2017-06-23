@@ -46,3 +46,10 @@ ___
 > DATA.tree initiation
 
 
+___
+
+# R start here
+
+## tous ce qu'on peut faire dans l'ordre et listes de packages
+
+[lien](https://github.com/rstudio/RStartHere) 
