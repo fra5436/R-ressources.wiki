@@ -53,3 +53,11 @@ ___
 ## tous ce qu'on peut faire dans l'ordre et listes de packages
 
 [lien](https://github.com/rstudio/RStartHere) 
+
+___
+
+# Dplyr
+
+## un walkthrough dplyr cool
+
+[listendata.com](http://www.listendata.com/2016/08/dplyr-tutorial.html)
